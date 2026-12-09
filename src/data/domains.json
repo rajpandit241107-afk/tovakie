@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Web Dev",
+    "name": "Web Dev",
+    "fullName": "Web Development",
+    "icon": "Code2",
+    "count": "340+ Opportunities",
+    "description": "React, Next.js, Node.js & full-stack engineering"
+  },
+  {
+    "id": "AI/ML",
+    "name": "AI/ML",
+    "fullName": "AI & Machine Learning",
+    "icon": "BrainCircuit",
+    "count": "210+ Opportunities",
+    "description": "LLMs, PyTorch, RAG pipelines & computer vision"
+  },
+  {
+    "id": "Data Science",
+    "name": "Data Science",
+    "fullName": "Data Science & Analytics",
+    "icon": "BarChart3",
+    "count": "185+ Opportunities",
+    "description": "Python, SQL, Power BI & predictive modeling"
+  },
+  {
+    "id": "UI/UX",
+    "name": "UI/UX",
+    "fullName": "UI/UX & Product Design",
+    "icon": "Palette",
+    "count": "150+ Opportunities",
+    "description": "Figma, design systems, prototyping & research"
+  },
+  {
+    "id": "Cloud",
+    "name": "Cloud",
+    "fullName": "Cloud & DevOps",
+    "icon": "Cloud",
+    "count": "165+ Opportunities",
+    "description": "AWS, Docker, Kubernetes & CI/CD automation"
+  },
+  {
+    "id": "Cybersecurity",
+    "name": "Cybersecurity",
+    "fullName": "Cybersecurity",
+    "icon": "ShieldCheck",
+    "count": "110+ Opportunities",
+    "description": "AppSec, SOC analysis, ethical hacking & cloud security"
+  }
+]

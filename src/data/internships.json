@@ -1,0 +1,304 @@
+[
+  {
+    "id": "int-1",
+    "role": "Frontend Engineering Intern",
+    "company": "RazorpayX Labs",
+    "initials": "RX",
+    "logoBg": "bg-[#1B365D]",
+    "location": "Bengaluru, India",
+    "mode": "Remote",
+    "stipend": "₹2,500 / month",
+    "isPaid": true,
+    "duration": "6 Months",
+    "durationMonths": 6,
+    "domain": "Web Dev",
+    "verified": true,
+    "applicants": 342,
+    "openings": 4,
+    "applyBy": "30 Dec 2026",
+    "postedAgo": "2 days ago",
+    "skills": ["React", "TypeScript", "Tailwind CSS", "REST APIs"],
+    "description": "Build high-performance fintech dashboards and reusable design-system components alongside senior product engineers.",
+    "overview": "As a Frontend Engineering Intern at RazorpayX Labs, you will collaborate with product designers and backend engineers to ship responsive, accessible banking workflows used by thousands of startups across India.",
+    "responsibilities": [
+      "Develop reusable UI components in React and TypeScript with Tailwind CSS.",
+      "Integrate RESTful APIs and manage client-side state cleanly.",
+      "Optimize Core Web Vitals, bundle sizes, and mobile responsiveness.",
+      "Participate in daily standups, sprint planning, and peer code reviews."
+    ],
+    "eligibility": [
+      "Currently pursuing B.Tech/B.E./MCA or recent 2025/2026 graduate.",
+      "Strong fundamentals in JavaScript (ES6+), React hooks, and CSS.",
+      "Prior personal or academic web project hosted on GitHub.",
+      "Available for 6 months full-time (flexible college exam leaves provided)."
+    ],
+    "perks": [
+      "Verified Internship Completion Certificate",
+      "Letter of Recommendation from Engineering Manager",
+      "Pre-Placement Offer (PPO) opportunity based on performance",
+      "Flexible remote hours & ₹200 monthly internet allowance"
+    ]
+  },
+  {
+    "id": "int-2",
+    "role": "Applied AI & LLM Intern",
+    "company": "NeuralStack AI",
+    "initials": "NS",
+    "logoBg": "bg-[#C84B31]",
+    "location": "Hyderabad, India",
+    "mode": "Hybrid",
+    "stipend": "₹3,200 / month",
+    "isPaid": true,
+    "duration": "4 Months",
+    "durationMonths": 4,
+    "domain": "AI/ML",
+    "verified": true,
+    "applicants": 418,
+    "openings": 3,
+    "applyBy": "28 Dec 2026",
+    "postedAgo": "1 day ago",
+    "skills": ["Python", "PyTorch", "RAG", "LangChain"],
+    "description": "Evaluate retrieval pipelines, fine-tune domain-specific embeddings, and ship production AI copilots.",
+    "overview": "Join NeuralStack AI's applied research team to build enterprise-grade Retrieval-Augmented Generation (RAG) systems and agentic evaluation benchmarks.",
+    "responsibilities": [
+      "Design and benchmark chunking, embedding, and reranking pipelines.",
+      "Build evaluation harnesses to measure hallucination rates and latency.",
+      "Prototype FastAPI microservices for LLM inference and tool calling.",
+      "Document experiment results and present weekly findings to the team."
+    ],
+    "eligibility": [
+      "Strong Python programming skills and familiarity with PyTorch or Hugging Face.",
+      "Understanding of vector databases, embeddings, and prompt engineering.",
+      "Ability to commute to Hyderabad office 2 days a week."
+    ],
+    "perks": [
+      "Verified Internship Certificate & LoR",
+      "Access to dedicated GPU compute credits",
+      "Mentorship from ex-research scientists",
+      "PPO conversion track for top performers"
+    ]
+  },
+  {
+    "id": "int-3",
+    "role": "Product Design (UI/UX) Intern",
+    "company": "FinFlow Studio",
+    "initials": "FF",
+    "logoBg": "bg-[#4A6B53]",
+    "location": "Mumbai, India",
+    "mode": "Remote",
+    "stipend": "₹1,800 / month",
+    "isPaid": true,
+    "duration": "3 Months",
+    "durationMonths": 3,
+    "domain": "UI/UX",
+    "verified": true,
+    "applicants": 215,
+    "openings": 2,
+    "applyBy": "05 Jan 2027",
+    "postedAgo": "3 days ago",
+    "skills": ["Figma", "Prototyping", "User Research", "Design Systems"],
+    "description": "Craft intuitive mobile and web flows, conduct usability testing sessions, and maintain interactive Figma component libraries.",
+    "overview": "FinFlow Studio is reimagining personal finance for Gen-Z. You will work directly with our Lead Product Designer from wireframing to high-fidelity prototypes.",
+    "responsibilities": [
+      "Create user flows, wireframes, and interactive prototypes in Figma.",
+      "Conduct 1-on-1 user interviews and synthesize usability insights.",
+      "Expand our Figma token and component library with WCAG contrast compliance.",
+      "Collaborate with frontend developers during design handoff."
+    ],
+    "eligibility": [
+      "Portfolio showcasing 2+ UI/UX case studies (Behance, Dribbble, or Notion).",
+      "Proficiency in Figma Auto-Layout, variants, and prototyping.",
+      "Strong visual hierarchy and empathy for end users."
+    ],
+    "perks": [
+      "Verified Certificate & Portfolio Review",
+      "5-day work week with async-first culture",
+      "Figma Pro license & design book stipend"
+    ]
+  },
+  {
+    "id": "int-4",
+    "role": "Data Science & Analytics Intern",
+    "company": "MetricPulse",
+    "initials": "MP",
+    "logoBg": "bg-[#2C4A52]",
+    "location": "Gurugram, India",
+    "mode": "Hybrid",
+    "stipend": "₹2,200 / month",
+    "isPaid": true,
+    "duration": "6 Months",
+    "durationMonths": 6,
+    "domain": "Data Science",
+    "verified": true,
+    "applicants": 289,
+    "openings": 5,
+    "applyBy": "02 Jan 2027",
+    "postedAgo": "4 days ago",
+    "skills": ["SQL", "Python", "Pandas", "Power BI"],
+    "description": "Analyze customer retention funnels, build predictive churn models, and present executive-ready data stories.",
+    "overview": "MetricPulse helps D2C brands decode customer behavior. You will turn raw event streams into actionable growth dashboards and predictive models.",
+    "responsibilities": [
+      "Write complex SQL queries to extract and clean behavioral cohorts.",
+      "Build automated KPI dashboards in Power BI / Looker Studio.",
+      "Train and validate logistic regression and tree-based churn models.",
+      "Partner with growth managers on A/B test statistical analysis."
+    ],
+    "eligibility": [
+      "Solid command of SQL, Python (Pandas, Scikit-learn), and statistics.",
+      "Experience building at least one end-to-end analytics dashboard.",
+      "Strong written and verbal communication skills."
+    ],
+    "perks": [
+      "Verified Internship Certificate",
+      "Full-time Data Analyst conversion opportunity",
+      "Free lunch on hybrid office days"
+    ]
+  },
+  {
+    "id": "int-5",
+    "role": "Cloud & DevOps Intern",
+    "company": "SkyScale Systems",
+    "initials": "SS",
+    "logoBg": "bg-[#6E473B]",
+    "location": "Pune, India",
+    "mode": "Remote",
+    "stipend": "₹2,400 / month",
+    "isPaid": true,
+    "duration": "5 Months",
+    "durationMonths": 5,
+    "domain": "Cloud",
+    "verified": true,
+    "applicants": 176,
+    "openings": 2,
+    "applyBy": "10 Jan 2027",
+    "postedAgo": "5 days ago",
+    "skills": ["AWS", "Docker", "Kubernetes", "Terraform"],
+    "description": "Automate CI/CD deployment workflows, monitor containerized microservices, and optimize cloud infrastructure costs.",
+    "overview": "Work with SkyScale's platform engineering team to maintain 99.95% uptime across multi-region AWS clusters using Infrastructure as Code.",
+    "responsibilities": [
+      "Write GitHub Actions CI/CD pipelines for containerized Node/Go services.",
+      "Manage Terraform modules for VPC, ECS, and RDS provisioning.",
+      "Set up Prometheus and Grafana alerting dashboards.",
+      "Assist in zero-downtime blue/green deployments."
+    ],
+    "eligibility": [
+      "Hands-on familiarity with Linux CLI, Docker, and Git.",
+      "Basic understanding of AWS core services (EC2, S3, IAM, VPC).",
+      "AWS Cloud Practitioner or equivalent coursework is a plus."
+    ],
+    "perks": [
+      "Verified Certificate & AWS Exam Voucher",
+      "100% Remote & flexible hours",
+      "Mentorship from Principal DevOps Architects"
+    ]
+  },
+  {
+    "id": "int-6",
+    "role": "Cybersecurity Analyst Intern",
+    "company": "ShieldGrid Sec",
+    "initials": "SG",
+    "logoBg": "bg-[#22201E]",
+    "location": "Chennai, India",
+    "mode": "Hybrid",
+    "stipend": "₹2,000 / month",
+    "isPaid": true,
+    "duration": "4 Months",
+    "durationMonths": 4,
+    "domain": "Cybersecurity",
+    "verified": true,
+    "applicants": 134,
+    "openings": 3,
+    "applyBy": "08 Jan 2027",
+    "postedAgo": "1 week ago",
+    "skills": ["Network Security", "SIEM", "OWASP", "Linux"],
+    "description": "Assist in vulnerability assessments, analyze SOC threat alerts, and harden cloud-native web applications.",
+    "overview": "ShieldGrid Sec protects fintech and SaaS companies from modern threats. You will shadow senior AppSec and SOC engineers on live audits.",
+    "responsibilities": [
+      "Perform web application security testing aligned with OWASP Top 10.",
+      "Triage SIEM alerts and document incident response playbooks.",
+      "Run automated SAST/DAST scans and verify remediation patches."
+    ],
+    "eligibility": [
+      "Understanding of HTTP, TCP/IP, DNS, and Linux fundamentals.",
+      "Familiarity with Burp Suite, Nmap, or Wireshark.",
+      "CTF participation or security certifications (e.g., Security+) is a plus."
+    ],
+    "perks": [
+      "Verified Internship Certificate",
+      "Letter of Recommendation",
+      "Sponsored CTF & lab subscriptions"
+    ]
+  },
+  {
+    "id": "int-7",
+    "role": "Open-Source Web Dev Fellow",
+    "company": "CivicTech India",
+    "initials": "CT",
+    "logoBg": "bg-[#3B5949]",
+    "location": "New Delhi, India",
+    "mode": "Remote",
+    "stipend": "Unpaid (Certificate + LoR)",
+    "isPaid": false,
+    "duration": "2 Months",
+    "durationMonths": 2,
+    "domain": "Web Dev",
+    "verified": true,
+    "applicants": 162,
+    "openings": 6,
+    "applyBy": "15 Jan 2027",
+    "postedAgo": "3 days ago",
+    "skills": ["HTML/CSS", "JavaScript", "React", "Git"],
+    "description": "Contribute to open-source public-good web portals improving civic literacy and accessibility for students.",
+    "overview": "A beginner-friendly 2-month remote fellowship designed for first- and second-year college students looking to build real-world GitHub contributions.",
+    "responsibilities": [
+      "Fix UI bugs and improve accessibility across React web portals.",
+      "Write clean pull requests and respond to maintainer code reviews.",
+      "Collaborate with fellow student contributors in weekly community calls."
+    ],
+    "eligibility": [
+      "Open to all college students with basic HTML, CSS, and JavaScript knowledge.",
+      "10–12 hours per week commitment."
+    ],
+    "perks": [
+      "Verified Fellowship Certificate & LoR",
+      "Public GitHub contribution portfolio",
+      "1-on-1 resume review upon completion"
+    ]
+  },
+  {
+    "id": "int-8",
+    "role": "UI/UX & Brand Design Intern",
+    "company": "KalaCraft Labs",
+    "initials": "KC",
+    "logoBg": "bg-[#A84432]",
+    "location": "Jaipur, India",
+    "mode": "On-site",
+    "stipend": "₹1,500 / month",
+    "isPaid": true,
+    "duration": "3 Months",
+    "durationMonths": 3,
+    "domain": "UI/UX",
+    "verified": true,
+    "applicants": 94,
+    "openings": 2,
+    "applyBy": "12 Jan 2027",
+    "postedAgo": "6 days ago",
+    "skills": ["Figma", "Illustrator", "Web Design"],
+    "description": "Design landing pages, micro-interactions, and visual brand assets for D2C consumer apps.",
+    "overview": "Work on-site with KalaCraft's creative studio in Jaipur to craft memorable digital brand experiences and responsive web interfaces.",
+    "responsibilities": [
+      "Design marketing landing pages and mobile app screens in Figma.",
+      "Create custom vector icons and social campaign templates.",
+      "Iterate quickly based on client and creative director feedback."
+    ],
+    "eligibility": [
+      "Strong eye for typography, color, and layout.",
+      "Ability to work on-site in Jaipur."
+    ],
+    "perks": [
+      "Verified Internship Certificate",
+      "Creative studio workspace & mentorship",
+      "Full-time Junior Designer offer potential"
+    ]
+  }
+]

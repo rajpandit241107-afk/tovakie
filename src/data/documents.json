@@ -1,0 +1,99 @@
+{
+  "certificateTypes": [
+    {
+      "id": "course",
+      "badge": "Course Certificate",
+      "title": "Course Completion Certificate",
+      "description": "Awarded upon completing all cohort modules, capstone projects, and passing the final evaluation.",
+      "sampleId": "CERT-2026-001",
+      "sampleHolder": "Ananya Sharma",
+      "sampleTitle": "Full-Stack React & Node.js Bootcamp",
+      "sampleDate": "18 Nov 2026",
+      "accent": "from-[#1E3A8A] to-[#2563EB]"
+    },
+    {
+      "id": "internship",
+      "badge": "Internship Certificate",
+      "title": "Verified Internship Certificate",
+      "description": "Co-signed by Tovakie and the hiring partner after successful completion of your internship tenure.",
+      "sampleId": "CERT-2026-002",
+      "sampleHolder": "Devansh Patel",
+      "sampleTitle": "Applied AI & LLM Internship · NeuralStack AI",
+      "sampleDate": "02 Dec 2026",
+      "accent": "from-emerald-600 to-teal-700"
+    },
+    {
+      "id": "assessment",
+      "badge": "Assessment Certificate",
+      "title": "Skill Assessment Credential",
+      "description": "Issued to candidates scoring in the top percentile of proctored technical, coding, or domain tests.",
+      "sampleId": "CERT-2026-003",
+      "sampleHolder": "Aarav Sharma",
+      "sampleTitle": "React 19 & Frontend Architecture (Top 5%)",
+      "sampleDate": "25 Nov 2026",
+      "accent": "from-indigo-600 to-purple-700"
+    }
+  ],
+  "records": [
+    {
+      "id": "TOV-AIML-2026-8942",
+      "type": "certificate",
+      "category": "Course Certificate",
+      "studentName": "Kenji Tanaka",
+      "domain": "Artificial Intelligence & Machine Learning — Indo-Japan Technology Collaboration Program",
+      "issuer": "Tovakie Technologies",
+      "issueDate": "December 2026",
+      "status": "Valid & Authentic"
+    },
+    {
+      "id": "CERT-2026-001",
+      "type": "certificate",
+      "category": "Course Certificate",
+      "studentName": "Ananya Sharma",
+      "domain": "Web Development — Full-Stack React & Node.js Bootcamp",
+      "issuer": "Tovakie Academy",
+      "issueDate": "18 Nov 2026",
+      "status": "Valid & Authentic"
+    },
+    {
+      "id": "CERT-2026-002",
+      "type": "certificate",
+      "category": "Internship Certificate",
+      "studentName": "Devansh Patel",
+      "domain": "AI/ML — Applied AI & LLM Intern at NeuralStack AI",
+      "issuer": "Tovakie & NeuralStack AI",
+      "issueDate": "02 Dec 2026",
+      "status": "Valid & Authentic"
+    },
+    {
+      "id": "CERT-2026-003",
+      "type": "certificate",
+      "category": "Assessment Certificate",
+      "studentName": "Aarav Sharma",
+      "domain": "Web Development — React 19 & Frontend Architecture (Top 5%)",
+      "issuer": "Tovakie Assessment Board",
+      "issueDate": "25 Nov 2026",
+      "status": "Valid & Authentic"
+    },
+    {
+      "id": "OFFER-2026-101",
+      "type": "offer",
+      "category": "Internship Offer Letter",
+      "studentName": "Aarav Sharma",
+      "domain": "Web Development — Frontend Engineering Intern at RazorpayX Labs",
+      "issuer": "RazorpayX Labs (Verified via Tovakie)",
+      "issueDate": "01 Dec 2026",
+      "status": "Active Offer · Verified"
+    },
+    {
+      "id": "OFFER-2026-102",
+      "type": "offer",
+      "category": "Internship Offer Letter",
+      "studentName": "Meera Krishnan",
+      "domain": "UI/UX — Product Design Intern at FinFlow Studio",
+      "issuer": "FinFlow Studio (Verified via Tovakie)",
+      "issueDate": "04 Dec 2026",
+      "status": "Active Offer · Verified"
+    }
+  ]
+}

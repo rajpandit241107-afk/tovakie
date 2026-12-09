@@ -1,0 +1,244 @@
+{
+  "overview": [
+    {
+      "icon": "Briefcase",
+      "title": "Verified Paid Internships",
+      "description": "Every employer and stipend is vetted by our trust team so you apply with 100% confidence."
+    },
+    {
+      "icon": "GraduationCap",
+      "title": "Industry-Aligned Courses",
+      "description": "Learn practical skills through project-based cohorts taught by engineers and designers from top tech firms."
+    },
+    {
+      "icon": "Award",
+      "title": "Skill Assessments & Certificates",
+      "description": "Prove your capabilities with proctored skill badges and QR-verified credentials recruiters trust."
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "icon": "ShieldCheck",
+      "title": "100% Verified Listings",
+      "description": "Zero ghost jobs or fake stipends. Every internship partner undergoes strict verification before going live."
+    },
+    {
+      "icon": "Zap",
+      "title": "Fast-Track Hiring",
+      "description": "Stand out with verified skill scores and get shortlisted 3x faster by 350+ partner companies."
+    },
+    {
+      "icon": "Compass",
+      "title": "1-on-1 Career Mentorship",
+      "description": "Access AI-assisted resume reviews, mock interviews, and personalized domain roadmaps."
+    },
+    {
+      "icon": "BadgeCheck",
+      "title": "Tamper-Proof Credentials",
+      "description": "Every course and internship certificate includes a unique verification ID for instant employer checks."
+    }
+  ],
+  "stats": [
+    {
+      "id": "students",
+      "value": 50000,
+      "suffix": "+",
+      "label": "Active Students",
+      "sublabel": "Across 400+ universities"
+    },
+    {
+      "id": "internships",
+      "value": 1200,
+      "suffix": "+",
+      "label": "Live Internships",
+      "sublabel": "Remote, Hybrid & On-site"
+    },
+    {
+      "id": "placement",
+      "value": 95,
+      "suffix": "%",
+      "label": "Placement Support",
+      "sublabel": "For certified graduates"
+    },
+    {
+      "id": "partners",
+      "value": 350,
+      "suffix": "+",
+      "label": "Hiring Partners",
+      "sublabel": "Startups & Fortune 500s"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t-1",
+      "name": "Ananya Sharma",
+      "role": "Frontend Intern → SDE-1 at RazorpayX",
+      "college": "NIT Surathkal",
+      "initials": "AS",
+      "avatarBg": "bg-[#1B365D]",
+      "quote": "Completing the Full-Stack React Bootcamp and passing the Web Dev assessment got me 4 interview calls in two weeks. I converted my 6-month internship into a full-time offer!"
+    },
+    {
+      "id": "t-2",
+      "name": "Devansh Patel",
+      "role": "Applied AI Intern at NeuralStack",
+      "college": "IIIT Hyderabad",
+      "initials": "DP",
+      "avatarBg": "bg-[#C84B31]",
+      "quote": "Unlike generic job boards, Tovakie's verified skill badges actually mattered to hiring managers. The RAG capstone project was the main talking point in my interview."
+    },
+    {
+      "id": "t-3",
+      "name": "Meera Krishnan",
+      "role": "Product Design Intern at FinFlow",
+      "college": "NID Ahmedabad",
+      "initials": "MK",
+      "avatarBg": "bg-[#4A6B53]",
+      "quote": "The free Figma Design Systems course helped me structure my portfolio properly. Within 10 days of applying on Tovakie, I landed a paid remote internship."
+    },
+    {
+      "id": "t-4",
+      "name": "Rishabh Tiwari",
+      "role": "Cloud & DevOps Intern at SkyScale",
+      "college": "VIT Vellore",
+      "initials": "RT",
+      "avatarBg": "bg-[#8F5B28]",
+      "quote": "Having my certificate verifiable directly on the portal gave recruiters immediate confidence. The career tools and mock interview prep were a huge bonus."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are all internships on Tovakie verified and paid?",
+      "a": "Yes. Our trust & safety team verifies every employer's registration, role details, and stipend range before publishing. We prioritize paid internships with transparent duration and mode."
+    },
+    {
+      "q": "Do I get a certificate for Free courses as well?",
+      "a": "Absolutely! Both our free and paid courses include a verified digital certificate upon completing all modules and passing the final assessment."
+    },
+    {
+      "q": "How do Skill Assessments help me get hired faster?",
+      "a": "When you score in the top percentile of a domain assessment (e.g., React, Python, UI/UX), a Verified Skill Badge is attached to your profile, pushing your application to the top of recruiter shortlists."
+    },
+    {
+      "q": "Can employers verify my Tovakie certificates?",
+      "a": "Yes. Every certificate and internship completion letter carries a unique Credential ID that anyone can validate instantly via our Verify Document page."
+    },
+    {
+      "q": "What if I am a beginner with no prior experience?",
+      "a": "Start with our beginner-friendly courses (many are free), build 2–3 guided portfolio projects, and apply to entry-level remote internships designed specifically for first-time applicants."
+    }
+  ],
+  "about": {
+    "story": "Founded in 2023, Tovakie was built to bridge the gap between university classrooms and modern tech careers. Too many talented students struggle with unverified job boards, outdated curricula, and opaque hiring processes. We combined structured cohort learning, proctored skill assessments, and verified paid internships into one unified career launchpad.",
+    "mission": "To democratize access to high-quality technical education and verified career opportunities for every ambitious student, regardless of their college tier or geography.",
+    "vision": "To become the most trusted skill-first career ecosystem where verified talent connects directly with forward-thinking companies in minutes, not months.",
+    "team": [
+      {
+        "name": "Siddharth Rao",
+        "role": "Co-Founder & CEO",
+        "bio": "Former Engineering Manager at Razorpay. Passionate about meritocratic early-career hiring.",
+        "initials": "SR",
+        "bg": "bg-[#1B365D]"
+      },
+      {
+        "name": "Nandini Iyer",
+        "role": "Co-Founder & Head of Curriculum",
+        "bio": "Ex-Google Software Engineer & educator who has mentored 15,000+ students across India.",
+        "initials": "NI",
+        "bg": "bg-[#C84B31]"
+      },
+      {
+        "name": "Karan Malhotra",
+        "role": "VP of Employer Partnerships",
+        "bio": "Built campus & early-talent pipelines across 350+ high-growth startups and tech enterprises.",
+        "initials": "KM",
+        "bg": "bg-[#4A6B53]"
+      },
+      {
+        "name": "Zoya Khan",
+        "role": "Head of Product & Design",
+        "bio": "Design systems specialist focused on accessible, student-first learning experiences.",
+        "initials": "ZK",
+        "bg": "bg-[#6E473B]"
+      }
+    ],
+    "achievements": [
+      {
+        "year": "2023",
+        "title": "Tovakie Founded",
+        "description": "Launched our first cohort of 500 students with 25 partner startups in Bengaluru."
+      },
+      {
+        "year": "2024",
+        "title": "10,000+ Verified Placements",
+        "description": "Introduced tamper-proof QR credential verification and proctored skill assessments."
+      },
+      {
+        "year": "2025",
+        "title": "National EdTech Innovation Award",
+        "description": "Recognized for 95% placement support and expanding to 400+ university campuses."
+      },
+      {
+        "year": "2026",
+        "title": "50,000+ Active Learners",
+        "description": "Crossed 1,200+ live verified internships and 350+ global & Indian hiring partners."
+      }
+    ]
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "December 2026",
+      "sections": [
+        {
+          "heading": "1. Information We Collect",
+          "body": "We collect information you provide directly when registering, applying for internships, or enrolling in courses — including your name, email address, educational background, and resume details."
+        },
+        {
+          "heading": "2. How We Use Your Data",
+          "body": "Your data is used to personalize course recommendations, share your verified profile with employers you explicitly apply to, and issue tamper-proof digital certificates."
+        },
+        {
+          "heading": "3. Data Protection & Control",
+          "body": "We never sell your personal information to third-party data brokers. You can request data export or account deletion at any time by contacting privacy@tovakie.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "updated": "December 2026",
+      "sections": [
+        {
+          "heading": "1. Platform Usage",
+          "body": "By accessing Tovakie, you agree to provide accurate academic and identity information. Misrepresentation of credentials or automated scraping of listings is strictly prohibited."
+        },
+        {
+          "heading": "2. Employer & Student Conduct",
+          "body": "All internship listings must honor stated stipends and durations. Students must uphold academic integrity during skill assessments and course projects."
+        },
+        {
+          "heading": "3. Intellectual Property",
+          "body": "Course materials, video lectures, and assessment banks remain the intellectual property of Tovakie and its partner instructors for personal, non-commercial learning."
+        }
+      ]
+    },
+    "refund": {
+      "title": "Refund Policy",
+      "updated": "December 2026",
+      "sections": [
+        {
+          "heading": "1. 7-Day No-Questions-Asked Refund",
+          "body": "If you are not satisfied with a paid course, you may request a full 100% refund within 7 calendar days of purchase, provided less than 25% of course modules have been completed."
+        },
+        {
+          "heading": "2. Processing Timeline",
+          "body": "Approved refunds are processed back to your original payment method within 5–7 business days."
+        },
+        {
+          "heading": "3. Free Courses & Internships",
+          "body": "Applying to internships on Tovakie is always 100% free for students. Free courses carry no charges."
+        }
+      ]
+    }
+  }
+}

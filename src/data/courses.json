@@ -1,0 +1,265 @@
+[
+  {
+    "id": "crs-1",
+    "title": "Full-Stack React & Node.js Bootcamp",
+    "instructor": "Aarav Mehta · Ex-Atlassian",
+    "instructorBio": "Senior Staff Engineer with 9+ years building scalable web apps at Atlassian and Flipkart. Mentored 14,000+ students.",
+    "domain": "Web Dev",
+    "rating": 4.9,
+    "reviewsCount": 1840,
+    "isFree": false,
+    "price": "₹199",
+    "originalPrice": "₹499",
+    "duration": "12 Weeks",
+    "level": "Beginner to Pro",
+    "enrolled": "14.2k+",
+    "certificate": true,
+    "badgeColor": "from-[#1B365D] to-[#132644]",
+    "description": "Master modern full-stack engineering from React 19 and Tailwind CSS to Node.js, Express, PostgreSQL, and cloud deployment.",
+    "skillsCovered": ["React 19", "TypeScript", "Tailwind CSS", "Node.js", "PostgreSQL", "REST & JWT"],
+    "highlights": ["4 Production Projects", "Live Code Reviews", "Placement Prep"],
+    "curriculum": [
+      {
+        "moduleTitle": "Module 1: Modern JavaScript & TypeScript Foundations",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "ES6+ Deep Dive, Closures & Async Patterns", "duration": "42 min", "isPreview": true },
+          { "title": "TypeScript Types, Interfaces & Generics", "duration": "55 min", "isPreview": false },
+          { "title": "Git Workflows & Collaborative PRs", "duration": "35 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 2: React Architecture & State Management",
+        "duration": "4 Weeks",
+        "lessons": [
+          { "title": "Component Composition, Hooks & Custom Hooks", "duration": "50 min", "isPreview": true },
+          { "title": "Routing, Forms & Optimistic UI Updates", "duration": "48 min", "isPreview": false },
+          { "title": "Tailwind CSS Design Systems", "duration": "45 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 3: Backend APIs with Node.js & PostgreSQL",
+        "duration": "4 Weeks",
+        "lessons": [
+          { "title": "RESTful API Design & Validation", "duration": "52 min", "isPreview": false },
+          { "title": "JWT Authentication & Role-Based Access", "duration": "60 min", "isPreview": false },
+          { "title": "Database Modeling & Indexing", "duration": "45 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 4: Capstone Deployment & Mock Interviews",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "CI/CD, Docker & Production Hosting", "duration": "40 min", "isPreview": false },
+          { "title": "Frontend & Full-Stack Interview Walkthrough", "duration": "55 min", "isPreview": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crs-2",
+    "title": "Generative AI & Applied LLMs Masterclass",
+    "instructor": "Dr. Priya Nair · AI Lead",
+    "instructorBio": "PhD in NLP and Principal AI Architect leading enterprise LLM & RAG deployments.",
+    "domain": "AI/ML",
+    "rating": 4.8,
+    "reviewsCount": 1290,
+    "isFree": false,
+    "price": "₹249",
+    "originalPrice": "₹599",
+    "duration": "10 Weeks",
+    "level": "Intermediate",
+    "enrolled": "9.8k+",
+    "certificate": true,
+    "badgeColor": "from-[#8F3420] to-[#C84B31]",
+    "description": "Go beyond basic prompting. Build production RAG systems, multi-step AI agents, and fine-tune open-weights models.",
+    "skillsCovered": ["Python", "RAG Pipelines", "Vector DBs", "LangChain", "LoRA Fine-Tuning", "LLM Evals"],
+    "highlights": ["RAG & Agents", "Fine-Tuning Labs", "Capstone Project"],
+    "curriculum": [
+      {
+        "moduleTitle": "Module 1: Transformer Architecture & Tokenization",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "Attention Mechanisms & Context Windows", "duration": "45 min", "isPreview": true },
+          { "title": "Structured Outputs & Function Calling", "duration": "38 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 2: Production Retrieval-Augmented Generation",
+        "duration": "4 Weeks",
+        "lessons": [
+          { "title": "Embeddings, Chunking & Hybrid Search", "duration": "52 min", "isPreview": true },
+          { "title": "Reranking & Citation Grounding", "duration": "47 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 3: Agentic Workflows & Fine-Tuning",
+        "duration": "4 Weeks",
+        "lessons": [
+          { "title": "Tool-Using Agents & Memory", "duration": "55 min", "isPreview": false },
+          { "title": "QLoRA Fine-Tuning & Automated Evals", "duration": "62 min", "isPreview": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crs-3",
+    "title": "UI/UX Design Systems with Figma",
+    "instructor": "Rohan Kapoor · Design Director",
+    "instructorBio": "Design Systems Lead who has shaped consumer fintech and SaaS products for 10M+ users.",
+    "domain": "UI/UX",
+    "rating": 4.9,
+    "reviewsCount": 950,
+    "isFree": true,
+    "price": "Free",
+    "originalPrice": null,
+    "duration": "6 Weeks",
+    "level": "Beginner",
+    "enrolled": "21.5k+",
+    "certificate": true,
+    "badgeColor": "from-[#3B5949] to-[#4A6B53]",
+    "description": "Learn Figma from scratch to build scalable design systems, interactive prototypes, and recruiter-ready UX case studies.",
+    "skillsCovered": ["Figma", "Auto-Layout", "Design Tokens", "Prototyping", "Accessibility"],
+    "highlights": ["Auto-Layout Mastery", "Design Tokens", "Portfolio Case Study"],
+    "curriculum": [
+      {
+        "moduleTitle": "Module 1: Visual Hierarchy & Figma Fundamentals",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "Grids, Typography & Color Contrast", "duration": "32 min", "isPreview": true },
+          { "title": "Mastering Figma Auto-Layout", "duration": "44 min", "isPreview": true }
+        ]
+      },
+      {
+        "moduleTitle": "Module 2: Components, Variables & Design Systems",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "Building Multi-State Component Variants", "duration": "48 min", "isPreview": false },
+          { "title": "Design Tokens for Dark & Light Modes", "duration": "36 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 3: Prototyping & Portfolio Handoff",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "Interactive Micro-Animations & Flows", "duration": "40 min", "isPreview": false },
+          { "title": "Structuring Your First UX Case Study", "duration": "45 min", "isPreview": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crs-4",
+    "title": "Data Science & Python Analytics",
+    "instructor": "Sneha Verma · Senior Data Scientist",
+    "instructorBio": "Data Science Lead specializing in growth analytics, experimentation, and predictive modeling.",
+    "domain": "Data Science",
+    "rating": 4.7,
+    "reviewsCount": 1120,
+    "isFree": false,
+    "price": "₹149",
+    "originalPrice": "₹399",
+    "duration": "8 Weeks",
+    "level": "Beginner",
+    "enrolled": "11.4k+",
+    "certificate": true,
+    "badgeColor": "from-[#25444D] to-[#1B365D]",
+    "description": "Turn raw datasets into business decisions using Python, Pandas, SQL, and interactive Power BI dashboards.",
+    "skillsCovered": ["Python", "Pandas", "SQL", "Statistics", "Power BI", "Scikit-Learn"],
+    "highlights": ["SQL + Pandas", "Real Datasets", "BI Dashboards"],
+    "curriculum": [
+      {
+        "moduleTitle": "Module 1: SQL & Exploratory Data Analysis",
+        "duration": "3 Weeks",
+        "lessons": [
+          { "title": "SQL Joins, Window Functions & CTEs", "duration": "46 min", "isPreview": true },
+          { "title": "Data Cleaning with Pandas & NumPy", "duration": "50 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 2: Visualization & Predictive Modeling",
+        "duration": "5 Weeks",
+        "lessons": [
+          { "title": "Executive Dashboards in Power BI", "duration": "48 min", "isPreview": false },
+          { "title": "Regression, Classification & A/B Testing", "duration": "58 min", "isPreview": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crs-5",
+    "title": "AWS Cloud Practitioner & Docker Foundations",
+    "instructor": "Vikram Joshi · Cloud Architect",
+    "instructorBio": "AWS Certified Solutions Architect Professional with 11 years in cloud infrastructure and DevOps.",
+    "domain": "Cloud",
+    "rating": 4.8,
+    "reviewsCount": 780,
+    "isFree": true,
+    "price": "Free",
+    "originalPrice": null,
+    "duration": "5 Weeks",
+    "level": "Beginner",
+    "enrolled": "16.1k+",
+    "certificate": true,
+    "badgeColor": "from-[#5A4234] to-[#7B5A44]",
+    "description": "Understand cloud architecture, IAM security, EC2/S3, and containerize your apps with Docker & Docker Compose.",
+    "skillsCovered": ["AWS Core", "IAM & VPC", "Docker", "Docker Compose", "Linux CLI"],
+    "highlights": ["Hands-on AWS Labs", "Docker Compose", "Exam Readiness"],
+    "curriculum": [
+      {
+        "moduleTitle": "Module 1: Cloud Computing & AWS Essentials",
+        "duration": "3 Weeks",
+        "lessons": [
+          { "title": "Regions, Availability Zones & IAM Best Practices", "duration": "35 min", "isPreview": true },
+          { "title": "Deploying Static & Dynamic Apps on S3 & EC2", "duration": "45 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 2: Containers with Docker",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "Writing Clean Dockerfiles & Multi-Stage Builds", "duration": "42 min", "isPreview": true },
+          { "title": "Multi-Container Stacks with Docker Compose", "duration": "38 min", "isPreview": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crs-6",
+    "title": "Ethical Hacking & Web App Security",
+    "instructor": "Kabir Sen · Principal AppSec",
+    "instructorBio": "Application Security Lead & bug bounty researcher who has secured banking and SaaS platforms.",
+    "domain": "Cybersecurity",
+    "rating": 4.8,
+    "reviewsCount": 640,
+    "isFree": false,
+    "price": "₹179",
+    "originalPrice": "₹449",
+    "duration": "8 Weeks",
+    "level": "Intermediate",
+    "enrolled": "7.3k+",
+    "certificate": true,
+    "badgeColor": "from-[#22201E] to-[#3A3632]",
+    "description": "Identify, exploit responsibly, and patch OWASP Top 10 vulnerabilities using industry-standard security tooling.",
+    "skillsCovered": ["OWASP Top 10", "Burp Suite", "Auth Security", "Network Recon", "AppSec"],
+    "highlights": ["OWASP Top 10", "Burp Suite Labs", "CTF Challenges"],
+    "curriculum": [
+      {
+        "moduleTitle": "Module 1: Web Protocols & Reconnaissance",
+        "duration": "2 Weeks",
+        "lessons": [
+          { "title": "HTTP Internals, Proxies & Burp Suite Setup", "duration": "40 min", "isPreview": true },
+          { "title": "Subdomain Enumeration & Attack Surface Mapping", "duration": "36 min", "isPreview": false }
+        ]
+      },
+      {
+        "moduleTitle": "Module 2: OWASP Top 10 & Remediation",
+        "duration": "6 Weeks",
+        "lessons": [
+          { "title": "SQL Injection, XSS & CSRF Exploits", "duration": "55 min", "isPreview": false },
+          { "title": "Broken Access Control & Secure Coding Fixes", "duration": "50 min", "isPreview": false }
+        ]
+      }
+    ]
+  }
+]

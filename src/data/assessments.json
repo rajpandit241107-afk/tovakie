@@ -1,0 +1,223 @@
+[
+  {
+    "id": "asmt-1",
+    "title": "React 19 & Modern Frontend Architecture",
+    "category": "Technical Assessments",
+    "domain": "Web Dev",
+    "durationMinutes": 10,
+    "totalMarks": 25,
+    "passingPercentage": 60,
+    "difficulty": "Intermediate",
+    "badge": "Verified Frontend Badge",
+    "rules": [
+      "All questions carry equal marks (5 marks each).",
+      "No negative marking for incorrect answers.",
+      "The test auto-submits when the countdown timer reaches zero.",
+      "Score 60% or above to earn the Verified Frontend Badge."
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Which hook is specifically designed to read and subscribe to context without causing unnecessary wrapper nesting?",
+        "options": ["useReducer", "useContext", "useRef", "useMemo"],
+        "correctIndex": 1
+      },
+      {
+        "id": "q2",
+        "prompt": "In React, what is the primary purpose of the 'key' prop when rendering lists?",
+        "options": [
+          "To style list items with unique CSS classes",
+          "To help React's reconciliation algorithm identify which items changed, added, or removed",
+          "To automatically sort array elements alphabetically",
+          "To pass sensitive data securely between components"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "q3",
+        "prompt": "Which HTTP status code indicates that a request succeeded and a new resource was created?",
+        "options": ["200 OK", "201 Created", "204 No Content", "304 Not Modified"],
+        "correctIndex": 1
+      },
+      {
+        "id": "q4",
+        "prompt": "What does 'stale-while-revalidate' caching strategy do?",
+        "options": [
+          "Blocks rendering until fresh network data arrives",
+          "Serves cached data immediately while fetching an updated version in the background",
+          "Deletes localStorage on every page reload",
+          "Prevents browser caching of static assets"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "q5",
+        "prompt": "Which CSS utility approach helps avoid specificity wars and dead CSS in large React codebases?",
+        "options": [
+          "Deeply nested ID selectors",
+          "Inline !important overrides",
+          "Utility-first classes (e.g., Tailwind CSS)",
+          "Global universal (*) selectors"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "asmt-2",
+    "title": "Data Structures & Algorithms Sprint",
+    "category": "Coding Assessments",
+    "domain": "Web Dev",
+    "durationMinutes": 15,
+    "totalMarks": 25,
+    "passingPercentage": 60,
+    "difficulty": "Hard",
+    "badge": "DSA Problem Solver",
+    "rules": [
+      "5 algorithmic & complexity analysis questions (5 marks each).",
+      "Analyze time and space complexity carefully before selecting.",
+      "Score 60%+ to unlock the DSA Problem Solver badge."
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What is the average-case time complexity of looking up a key in a well-distributed Hash Map?",
+        "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+        "correctIndex": 0
+      },
+      {
+        "id": "q2",
+        "prompt": "Which traversal of a Binary Search Tree (BST) yields elements in sorted ascending order?",
+        "options": ["Pre-order", "In-order", "Post-order", "Level-order"],
+        "correctIndex": 1
+      },
+      {
+        "id": "q3",
+        "prompt": "Which data structure is best suited for implementing Breadth-First Search (BFS) on a graph?",
+        "options": ["Stack", "Queue", "Min-Heap", "Trie"],
+        "correctIndex": 1
+      },
+      {
+        "id": "q4",
+        "prompt": "What is the worst-case time complexity of Merge Sort on an array of n elements?",
+        "options": ["O(n)", "O(n log n)", "O(n²)", "O(log n)"],
+        "correctIndex": 1
+      },
+      {
+        "id": "q5",
+        "prompt": "Detecting a cycle in a singly linked list in O(1) extra space is classically solved using:",
+        "options": [
+          "Floyd's Tortoise and Hare (two pointers)",
+          "Depth-first recursion with a hash set",
+          "Sorting the node values",
+          "Binary search on node indices"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "asmt-3",
+    "title": "Applied AI, RAG & Python Foundations",
+    "category": "Domain-Based Tests",
+    "domain": "AI/ML",
+    "durationMinutes": 12,
+    "totalMarks": 20,
+    "passingPercentage": 60,
+    "difficulty": "Intermediate",
+    "badge": "Applied AI Specialist",
+    "rules": [
+      "4 scenario-based domain questions (5 marks each).",
+      "Covers embeddings, RAG pipelines, and Python data structures.",
+      "No negative marking."
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "In a Retrieval-Augmented Generation (RAG) system, what is the primary role of a vector database?",
+        "options": [
+          "Training the base LLM weights from scratch",
+          "Storing dense embeddings and retrieving semantically similar document chunks",
+          "Rendering React UI components",
+          "Compressing PNG images"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "q2",
+        "prompt": "Why is 'chunk overlap' used when splitting long PDFs for RAG indexing?",
+        "options": [
+          "To preserve semantic context across chunk boundaries",
+          "To double the storage cost intentionally",
+          "To remove all punctuation",
+          "To encrypt the text"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "q3",
+        "prompt": "Which metric is commonly used to measure similarity between two normalized embedding vectors?",
+        "options": ["Cosine Similarity", "Levenshtein Distance", "Bubble Sort", "Cross-Site Scripting"],
+        "correctIndex": 0
+      },
+      {
+        "id": "q4",
+        "prompt": "In Python, which built-in data structure is ordered, mutable, and allows duplicate elements?",
+        "options": ["tuple", "set", "list", "frozenset"],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "asmt-4",
+    "title": "SQL, Analytics & UI/UX Aptitude",
+    "category": "MCQ Tests",
+    "domain": "Data Science",
+    "durationMinutes": 8,
+    "totalMarks": 20,
+    "passingPercentage": 50,
+    "difficulty": "Beginner",
+    "badge": "Core Aptitude Verified",
+    "rules": [
+      "4 quick-fire multiple-choice questions (5 marks each).",
+      "Ideal for first-time internship applicants.",
+      "Instant score report and answer explanations upon submission."
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Which SQL clause is used to filter aggregated groups created by GROUP BY?",
+        "options": ["WHERE", "HAVING", "ORDER BY", "DISTINCT"],
+        "correctIndex": 1
+      },
+      {
+        "id": "q2",
+        "prompt": "In UI/UX design, what does WCAG AA contrast ratio primarily ensure?",
+        "options": [
+          "Faster database queries",
+          "Readable text for users with visual impairments",
+          "Smaller JavaScript bundles",
+          "Automatic dark mode switching"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "q3",
+        "prompt": "Which HTTP method is idempotent and typically used to replace an entire resource?",
+        "options": ["POST", "PUT", "CONNECT", "TRACE"],
+        "correctIndex": 1
+      },
+      {
+        "id": "q4",
+        "prompt": "What does a p-value < 0.05 typically indicate in an A/B test?",
+        "options": [
+          "The result is statistically significant under the null hypothesis",
+          "The test had zero users",
+          "The conversion rate dropped by 50%",
+          "The experiment needs to be deleted"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]
