@@ -3,8 +3,10 @@ import { Search, BookOpen, RotateCcw } from 'lucide-react';
 import coursesData from '../data/courses.json';
 import domainsData from '../data/domains.json';
 import CourseCard from '../components/CourseCard';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function Courses() {
+  const { t } = useLanguage();
   const [search, setSearch] = useState('');
   const [priceTab, setPriceTab] = useState('All');
   const [category, setCategory] = useState('All');
@@ -41,11 +43,11 @@ export default function Courses() {
               <BookOpen className="h-3.5 w-3.5 text-[#C84B31]" />
               Course Catalog
             </span>
-            <h1 className="mt-3 font-heading text-3xl font-bold text-[#22201E] sm:text-4xl">
-              Industry-Aligned Courses
+            <h1 className="mt-3 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-4xl">
+              {t.pages.coursesTitle}
             </h1>
-            <p className="mt-1.5 text-sm text-[#5C574F]">
-              Learn job-ready skills with guided projects and QR-verified completion credentials.
+            <p className="mt-1.5 text-sm text-[#5C5855]">
+              {t.pages.coursesSub}
             </p>
           </div>
 
@@ -62,8 +64,8 @@ export default function Courses() {
                 onClick={() => setPriceTab(tab.id)}
                 className={`rounded-md px-4 py-2 text-xs font-semibold transition-all cursor-pointer ${
                   priceTab === tab.id
-                    ? 'bg-[#1B365D] text-[#F6F1E7] shadow-sm'
-                    : 'text-[#5C574F] hover:text-[#22201E]'
+                    ? 'bg-[#B8332A] text-white shadow-sm'
+                    : 'text-[#5C5855] hover:text-[#1F1E1D]'
                 }`}
               >
                 {tab.label}
@@ -93,8 +95,8 @@ export default function Courses() {
                 onClick={() => setCategory(cat)}
                 className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
                   category === cat
-                    ? 'bg-[#1B365D] text-[#F6F1E7]'
-                    : 'border border-[#D6CCB8] bg-[#F6F1E7]/70 text-[#5C574F] hover:border-[#1B365D]'
+                    ? 'bg-[#B8332A] text-white'
+                    : 'border border-[#D6CEC2] bg-[#F2EAE1]/70 text-[#5C5855] hover:border-[#B8332A]'
                 }`}
               >
                 {cat === 'All' ? 'All Categories' : cat}

@@ -1,7 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import {
-  GraduationCap,
   ChevronDown,
   Menu,
   X,
@@ -16,44 +15,15 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { useLanguage } from '../context/LanguageContext';
 
-const CAREER_TOOLS = [
-  {
-    name: 'Resume Builder',
-    desc: 'Split-screen live editor & printable PDF preview',
-    icon: FileText,
-    to: '/career-tools?tab=resume',
-  },
-  {
-    name: 'ATS Resume Checker',
-    desc: 'Match score, missing keywords & improvement tips',
-    icon: FileSearch,
-    to: '/career-tools?tab=ats',
-  },
-  {
-    name: 'Interview Preparation',
-    desc: 'HR, Technical & Behavioral Q&A flashcards',
-    icon: MessageSquare,
-    to: '/career-tools?tab=interview',
-  },
-  {
-    name: 'Coding Practice',
-    desc: 'Interactive problem list & code scratchpad',
-    icon: Code2,
-    to: '/career-tools?tab=coding',
-  },
-  {
-    name: 'Career Roadmaps',
-    desc: 'Step-by-step interactive learning tracks',
-    icon: Map,
-    to: '/career-tools?tab=roadmap',
-  },
-  {
-    name: 'Skill Evaluation',
-    desc: 'Self-assessment skill radar & gap finder',
-    icon: BarChart3,
-    to: '/career-tools?tab=evaluation',
-  },
+const TOOL_ROUTES = [
+  { icon: FileText, to: '/career-tools?tab=resume' },
+  { icon: FileSearch, to: '/career-tools?tab=ats' },
+  { icon: MessageSquare, to: '/career-tools?tab=interview' },
+  { icon: Code2, to: '/career-tools?tab=coding' },
+  { icon: Map, to: '/career-tools?tab=roadmap' },
+  { icon: BarChart3, to: '/career-tools?tab=evaluation' },
 ];
 
 export default function Navbar() {
@@ -61,6 +31,7 @@ export default function Navbar() {
   const [toolsOpen, setToolsOpen] = useState(false);
   const dropdownRef = useRef(null);
   const { user, isAuthenticated, logout } = useAuth();
+  const { lang, setLang, t } = useLanguage();
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -74,10 +45,10 @@ export default function Navbar() {
   }, []);
 
   const navLinkClass = ({ isActive }) =>
-    `text-sm font-medium transition-colors ${
+    `text-sm font-medium transition-colors whitespace-nowrap ${
       isActive
-        ? 'text-[#C84B31] font-semibold'
-        : 'text-[#5C574F] hover:text-[#1B365D]'
+        ? 'text-[#B8332A] font-semibold'
+        : 'text-[#5C5855] hover:text-[#1F1E1D]'
     }`;
 
   const handleLogout = () => {
@@ -86,44 +57,75 @@ export default function Navbar() {
     navigate('/');
   };
 
+  const LanguageToggle = () => (
+    <div
+      className="inline-flex items-center rounded-full border border-[#D6CEC2] bg-[#F2EAE1] p-0.5 shadow-inner"
+      role="group"
+      aria-label="Language switcher"
+    >
+      <button
+        type="button"
+        onClick={() => setLang('en')}
+        className={`rounded-full px-2.5 py-1 text-xs font-bold transition-all cursor-pointer ${
+          lang === 'en'
+            ? 'bg-[#B8332A] text-white shadow-sm'
+            : 'text-[#5C5855] hover:text-[#1F1E1D]'
+        }`}
+      >
+        EN
+      </button>
+      <button
+        type="button"
+        onClick={() => setLang('ja')}
+        className={`rounded-full px-2.5 py-1 text-xs font-bold transition-all cursor-pointer ${
+          lang === 'ja'
+            ? 'bg-[#B8332A] text-white shadow-sm'
+            : 'text-[#5C5855] hover:text-[#1F1E1D]'
+        }`}
+      >
+        日本語
+      </button>
+    </div>
+  );
+
   return (
-    <header className="sticky top-0 z-40 border-b border-[#D6CCB8] bg-[#F6F1E7]/92 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 border-t-2 border-t-[#B8332A] border-b border-b-[#D6CEC2] bg-[#FAF7F2]/95 backdrop-blur-md">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         {/* Brand Logo */}
-        <Link to="/" className="flex items-center gap-3 group">
+        <Link to="/" className="flex items-center gap-3 group shrink-0">
           <img
             src="/logo.jpg"
             alt="Tovakie Technologies Logo"
-            className="h-11 w-11 rounded-full border border-[#D6CCB8] bg-[#FBF8F1] object-contain p-0.5 shadow-sm transition-transform group-hover:scale-105"
+            className="h-11 w-11 rounded-full border border-[#D6CEC2] bg-[#FFFDF9] object-contain p-0.5 shadow-sm transition-transform group-hover:scale-105"
           />
           <div className="flex flex-col">
             <div className="flex items-center gap-1.5">
-              <span className="font-heading text-lg font-bold tracking-tight text-[#22201E] leading-none">
-                Tovakie Technologies
+              <span className="font-heading text-lg font-bold tracking-tight text-[#1F1E1D] leading-none">
+                {t.brandName}
               </span>
               <span className="hanko-stamp rounded-[3px] px-1 py-0.5 text-[9px] font-bold leading-none">
                 印
               </span>
             </div>
-            <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#5C574F]">
-              Indo-Japan Craft &amp; Careers
+            <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#5C5855]">
+              {t.brandTagline}
             </span>
           </div>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-6">
+        <nav className="hidden lg:flex items-center gap-5">
           <NavLink to="/" end className={navLinkClass}>
-            Home
+            {t.nav.home}
           </NavLink>
           <NavLink to="/internships" className={navLinkClass}>
-            Internships
+            {t.nav.internships}
           </NavLink>
           <NavLink to="/courses" className={navLinkClass}>
-            Courses
+            {t.nav.courses}
           </NavLink>
           <NavLink to="/assessments" className={navLinkClass}>
-            Assessments
+            {t.nav.assessments}
           </NavLink>
 
           {/* Career Tools Dropdown */}
@@ -131,34 +133,35 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setToolsOpen((prev) => !prev)}
-              className="flex items-center gap-1 text-sm font-medium text-[#5C574F] hover:text-[#1B365D] transition-colors cursor-pointer"
+              className="flex items-center gap-1 text-sm font-medium text-[#5C5855] hover:text-[#1F1E1D] transition-colors cursor-pointer whitespace-nowrap"
               aria-expanded={toolsOpen}
             >
-              Career Tools
+              {t.nav.careerTools}
               <ChevronDown
                 className={`h-4 w-4 transition-transform duration-200 ${
-                  toolsOpen ? 'rotate-180 text-[#C84B31]' : ''
+                  toolsOpen ? 'rotate-180 text-[#B8332A]' : ''
                 }`}
               />
             </button>
 
             {toolsOpen && (
               <div className="washi-card-elevated absolute left-0 mt-3 w-80 rounded-xl p-2">
-                {CAREER_TOOLS.map((tool) => {
-                  const Icon = tool.icon;
+                {t.nav.tools.map((tool, idx) => {
+                  const Icon = TOOL_ROUTES[idx].icon;
+                  const to = TOOL_ROUTES[idx].to;
                   return (
                     <Link
-                      key={tool.name}
-                      to={tool.to}
+                      key={to}
+                      to={to}
                       onClick={() => setToolsOpen(false)}
-                      className="flex items-start gap-3 rounded-lg p-2.5 transition-colors hover:bg-[#EFE8D8]/70"
+                      className="flex items-start gap-3 rounded-lg p-2.5 transition-colors hover:bg-[#F2EAE1]"
                     >
-                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-[#D6CCB8] bg-[#F6F1E7] text-[#1B365D]">
+                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-[#D6CEC2] bg-[#FAF7F2] text-[#B8332A]">
                         <Icon className="h-4 w-4" />
                       </div>
                       <div>
-                        <p className="text-sm font-semibold text-[#22201E]">{tool.name}</p>
-                        <p className="text-xs text-[#5C574F]">{tool.desc}</p>
+                        <p className="text-sm font-semibold text-[#1F1E1D]">{tool.name}</p>
+                        <p className="text-xs text-[#5C5855]">{tool.desc}</p>
                       </div>
                     </Link>
                   );
@@ -168,108 +171,113 @@ export default function Navbar() {
           </div>
 
           <NavLink to="/certificates" className={navLinkClass}>
-            Certificates
+            {t.nav.certificates}
           </NavLink>
 
           <NavLink to="/verify" className={navLinkClass}>
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-1">
               <ShieldCheck className="h-4 w-4 text-[#4A6B53]" />
-              Verify Document
+              {t.nav.verify}
             </span>
           </NavLink>
         </nav>
 
-        {/* Desktop Auth Actions */}
-        <div className="hidden lg:flex items-center gap-3">
+        {/* Desktop Language Switcher & Auth Actions */}
+        <div className="hidden lg:flex items-center gap-3 shrink-0">
+          <LanguageToggle />
+
           {isAuthenticated ? (
             <>
               <Link
                 to="/dashboard"
-                className="inline-flex items-center gap-2 rounded-lg border border-[#D6CCB8] bg-[#FBF8F1] px-3.5 py-2 text-sm font-semibold text-[#22201E] transition-colors hover:border-[#1B365D] hover:bg-[#EFE8D8]/60"
+                className="inline-flex items-center gap-2 rounded-lg border border-[#D6CEC2] bg-[#FFFDF9] px-3 py-2 text-xs font-semibold text-[#1F1E1D] transition-colors hover:border-[#B8332A] hover:bg-[#F2EAE1]"
               >
-                <LayoutDashboard className="h-4 w-4 text-[#1B365D]" />
-                <span>{user.name.split(' ')[0]}&apos;s Studio</span>
+                <LayoutDashboard className="h-4 w-4 text-[#B8332A]" />
+                <span>{user.name.split(' ')[0]}</span>
               </Link>
               <button
                 onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-[#5C574F] hover:bg-[#EFE8D8] hover:text-[#22201E] transition-colors cursor-pointer"
-                title="Sign out"
+                className="inline-flex items-center gap-1 rounded-lg px-2.5 py-2 text-xs font-medium text-[#5C5855] hover:bg-[#F2EAE1] hover:text-[#1F1E1D] transition-colors cursor-pointer"
+                title={t.nav.logout}
               >
                 <LogOut className="h-4 w-4" />
-                Logout
+                {t.nav.logout}
               </button>
             </>
           ) : (
             <>
               <Link
                 to="/login"
-                className="rounded-lg px-4 py-2 text-sm font-semibold text-[#22201E] transition-colors hover:bg-[#EFE8D8]"
+                className="rounded-lg px-3 py-2 text-sm font-semibold text-[#1F1E1D] transition-colors hover:bg-[#F2EAE1]"
               >
-                Login
+                {t.nav.login}
               </Link>
               <Link
                 to="/register"
-                className="rounded-lg bg-[#1B365D] px-4 py-2 text-sm font-semibold text-[#F6F1E7] shadow-sm transition-all hover:bg-[#142947]"
+                className="rounded-lg bg-[#B8332A] px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#96261E]"
               >
-                Register
+                {t.nav.register}
               </Link>
             </>
           )}
         </div>
 
-        {/* Mobile Menu Button */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg p-2 text-[#22201E] hover:bg-[#EFE8D8] lg:hidden"
-          aria-label="Toggle navigation menu"
-        >
-          {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-        </button>
+        {/* Mobile Controls */}
+        <div className="flex items-center gap-2 lg:hidden">
+          <LanguageToggle />
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            className="inline-flex items-center justify-center rounded-lg p-2 text-[#1F1E1D] hover:bg-[#F2EAE1]"
+            aria-label="Toggle navigation menu"
+          >
+            {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="border-t border-[#D6CCB8] bg-[#FBF8F1] px-4 py-4 lg:hidden">
+        <div className="border-t border-[#D6CEC2] bg-[#FFFDF9] px-4 py-4 lg:hidden">
           <div className="flex flex-col space-y-1">
             {[
-              { to: '/', label: 'Home', end: true },
-              { to: '/internships', label: 'Internships' },
-              { to: '/courses', label: 'Courses' },
-              { to: '/assessments', label: 'Assessments' },
-              { to: '/career-tools', label: 'Career Tools' },
-              { to: '/certificates', label: 'Certificates' },
-              { to: '/verify', label: 'Verify Document' },
+              { to: '/', label: t.nav.home, end: true },
+              { to: '/internships', label: t.nav.internships },
+              { to: '/courses', label: t.nav.courses },
+              { to: '/assessments', label: t.nav.assessments },
+              { to: '/career-tools', label: t.nav.careerTools },
+              { to: '/certificates', label: t.nav.certificates },
+              { to: '/verify', label: t.nav.verify },
             ].map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 end={item.end}
                 onClick={() => setMobileOpen(false)}
-                className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#22201E] hover:bg-[#EFE8D8]/70"
+                className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#1F1E1D] hover:bg-[#F2EAE1]"
               >
                 {item.label}
               </NavLink>
             ))}
           </div>
 
-          <div className="mt-4 border-t border-[#D6CCB8] pt-4 flex flex-col gap-2">
+          <div className="mt-4 border-t border-[#D6CEC2] pt-4 flex flex-col gap-2">
             {isAuthenticated ? (
               <>
                 <Link
                   to="/dashboard"
                   onClick={() => setMobileOpen(false)}
-                  className="flex items-center justify-center gap-2 rounded-lg bg-[#1B365D] px-4 py-2.5 text-sm font-semibold text-[#F6F1E7]"
+                  className="flex items-center justify-center gap-2 rounded-lg bg-[#B8332A] px-4 py-2.5 text-sm font-semibold text-white"
                 >
                   <LayoutDashboard className="h-4 w-4" />
-                  Student Dashboard
+                  {t.nav.dashboard}
                 </Link>
                 <button
                   onClick={handleLogout}
-                  className="flex items-center justify-center gap-2 rounded-lg border border-[#D6CCB8] px-4 py-2.5 text-sm font-semibold text-[#22201E]"
+                  className="flex items-center justify-center gap-2 rounded-lg border border-[#D6CEC2] px-4 py-2.5 text-sm font-semibold text-[#1F1E1D]"
                 >
                   <LogOut className="h-4 w-4" />
-                  Logout
+                  {t.nav.logout}
                 </button>
               </>
             ) : (
@@ -277,16 +285,16 @@ export default function Navbar() {
                 <Link
                   to="/login"
                   onClick={() => setMobileOpen(false)}
-                  className="rounded-lg border border-[#D6CCB8] px-4 py-2.5 text-center text-sm font-semibold text-[#22201E]"
+                  className="rounded-lg border border-[#D6CEC2] px-4 py-2.5 text-center text-sm font-semibold text-[#1F1E1D]"
                 >
-                  Login
+                  {t.nav.login}
                 </Link>
                 <Link
                   to="/register"
                   onClick={() => setMobileOpen(false)}
-                  className="rounded-lg bg-[#1B365D] px-4 py-2.5 text-center text-sm font-semibold text-[#F6F1E7]"
+                  className="rounded-lg bg-[#B8332A] px-4 py-2.5 text-center text-sm font-semibold text-white"
                 >
-                  Register
+                  {t.nav.register}
                 </Link>
               </div>
             )}

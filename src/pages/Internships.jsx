@@ -3,8 +3,10 @@ import { Search, SlidersHorizontal, RotateCcw, Briefcase } from 'lucide-react';
 import internshipsData from '../data/internships.json';
 import domainsData from '../data/domains.json';
 import InternshipCard from '../components/InternshipCard';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function Internships() {
+  const { t } = useLanguage();
   const [search, setSearch] = useState('');
   const [selectedDomain, setSelectedDomain] = useState('All');
   const [durationFilter, setDurationFilter] = useState('All');
@@ -72,11 +74,11 @@ export default function Internships() {
               <Briefcase className="h-3.5 w-3.5 text-[#C84B31]" />
               Verified Opportunities
             </span>
-            <h1 className="mt-3 font-heading text-3xl font-bold text-[#22201E] sm:text-4xl">
-              Explore Internships
+            <h1 className="mt-3 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-4xl">
+              {t.pages.internshipsTitle}
             </h1>
-            <p className="mt-1.5 text-sm text-[#5C574F]">
-              Filter by domain, duration, stipend, and work mode to find your ideal role.
+            <p className="mt-1.5 text-sm text-[#5C5855]">
+              {t.pages.internshipsSub}
             </p>
           </div>
           <p className="text-sm font-semibold text-[#5C574F]">
@@ -96,8 +98,8 @@ export default function Internships() {
                 onClick={() => setSelectedDomain(tab)}
                 className={`rounded-lg px-4 py-2 text-xs font-semibold transition-all cursor-pointer ${
                   active
-                    ? 'bg-[#1B365D] text-[#F6F1E7] shadow-sm'
-                    : 'border border-[#D6CCB8] bg-[#FBF8F1] text-[#5C574F] hover:border-[#1B365D] hover:text-[#1B365D]'
+                    ? 'bg-[#B8332A] text-white shadow-sm'
+                    : 'border border-[#D6CEC2] bg-[#FFFDF9] text-[#5C5855] hover:border-[#B8332A] hover:text-[#B8332A]'
                 }`}
               >
                 {tab === 'All' ? 'All Domains' : tab}

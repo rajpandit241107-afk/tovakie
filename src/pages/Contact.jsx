@@ -9,6 +9,7 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { useToast } from '../context/ToastContext';
+import { useLanguage } from '../context/LanguageContext';
 
 const INITIAL_FORM = {
   name: '',
@@ -22,6 +23,7 @@ export default function Contact() {
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
   const { showToast } = useToast();
+  const { t } = useLanguage();
 
   const validate = () => {
     const nextErrors = {};
@@ -61,8 +63,8 @@ export default function Contact() {
           <span className="inline-block rounded-md border border-[#D6CCB8] bg-[#FBF8F1] px-3.5 py-1 text-xs font-bold uppercase tracking-[0.15em] text-[#C84B31]">
             Contact Us
           </span>
-          <h1 className="mt-3 font-heading text-3xl font-bold text-[#22201E] sm:text-4xl">
-            We&apos;re Here to Guide Your Career Journey
+          <h1 className="mt-3 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-4xl">
+            {t.pages.contactTitle}
           </h1>
           <p className="mt-3 text-sm text-[#5C574F] sm:text-base">
             Have questions about internships, course enrollments, or document verification?
@@ -241,7 +243,7 @@ export default function Contact() {
 
               <button
                 type="submit"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#1B365D] px-6 py-3 text-sm font-semibold text-[#F6F1E7] shadow-sm transition-colors hover:bg-[#C84B31] cursor-pointer sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#B8332A] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#96261E] cursor-pointer sm:w-auto"
               >
                 <Send className="h-4 w-4" />
                 Send Message

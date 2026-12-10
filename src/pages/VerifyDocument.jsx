@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import documentsData from '../data/documents.json';
 import { useToast } from '../context/ToastContext';
+import { useLanguage } from '../context/LanguageContext';
 
 const TABS = [
   { id: 'certificate', label: 'Verify Certificate', icon: Award },
@@ -25,6 +26,7 @@ export default function VerifyDocument() {
   const [result, setResult] = useState(null);
   const [qrFileName, setQrFileName] = useState('');
   const { showToast } = useToast();
+  const { t } = useLanguage();
 
   const verifyId = (rawId, tab = activeTab) => {
     const normalized = rawId.trim().toUpperCase();
@@ -88,8 +90,8 @@ export default function VerifyDocument() {
           <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl border border-[#4A6B53]/40 bg-[#4A6B53]/15 text-[#4A6B53]">
             <ShieldCheck className="h-7 w-7" />
           </div>
-          <h1 className="mt-4 font-heading text-3xl font-bold text-[#22201E] sm:text-4xl">
-            Document Verification Portal
+          <h1 className="mt-4 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-4xl">
+            {t.pages.verifyTitle}
           </h1>
           <p className="mt-2 text-sm text-[#5C574F] sm:text-base">
             Instantly verify the authenticity of Tovakie certificates and partner internship offer letters.
@@ -108,8 +110,8 @@ export default function VerifyDocument() {
                 onClick={() => handleTabSwitch(tab.id)}
                 className={`inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold transition-all cursor-pointer ${
                   active
-                    ? 'bg-[#1B365D] text-[#F6F1E7] shadow-sm'
-                    : 'border border-[#D6CCB8] bg-[#FBF8F1] text-[#5C574F] hover:border-[#1B365D] hover:text-[#1B365D]'
+                    ? 'bg-[#B8332A] text-white shadow-sm'
+                    : 'border border-[#D6CEC2] bg-[#FFFDF9] text-[#5C5855] hover:border-[#B8332A] hover:text-[#B8332A]'
                 }`}
               >
                 <Icon className="h-4 w-4" />
@@ -180,7 +182,7 @@ export default function VerifyDocument() {
               </div>
               <button
                 type="submit"
-                className="rounded-lg bg-[#1B365D] px-6 py-3 text-sm font-semibold text-[#F6F1E7] shadow-sm hover:bg-[#C84B31] transition-colors cursor-pointer"
+                className="rounded-lg bg-[#B8332A] px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#96261E] transition-colors cursor-pointer"
               >
                 Verify Document
               </button>

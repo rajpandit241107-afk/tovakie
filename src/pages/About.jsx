@@ -1,9 +1,11 @@
 import { Target, Eye, Award, Users, CheckCircle2 } from 'lucide-react';
 import platformData from '../data/platform.json';
 import AnimatedCounter from '../components/AnimatedCounter';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function About() {
   const { about, stats } = platformData;
+  const { t } = useLanguage();
 
   return (
     <div>
@@ -21,8 +23,8 @@ export default function About() {
             <span className="inline-flex items-center gap-1.5 rounded-md border border-[#D6CCB8] bg-[#FBF8F1] px-3.5 py-1 text-xs font-bold uppercase tracking-[0.15em] text-[#C84B31]">
               About the Organization
             </span>
-            <h1 className="mt-4 font-heading text-3xl font-bold text-[#22201E] sm:text-5xl">
-              Bridging Campus Talent with Craft &amp; Integrity
+            <h1 className="mt-4 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-5xl">
+              {t.pages.aboutTitle}
             </h1>
             <p className="mt-5 text-base leading-relaxed text-[#5C574F] sm:text-lg">
               {about.story}
@@ -83,12 +85,12 @@ export default function About() {
       </section>
 
       {/* Stats Strip */}
-      <section className="asanoha-bg-light my-8 border-y border-[#D6CCB8] bg-[#1B365D] py-12 text-[#F6F1E7]">
+      <section className="asanoha-bg-light my-8 border-y border-[#D6CEC2] bg-[#1F1E1D] py-12 text-[#FAF7F2]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-6 text-center sm:grid-cols-2 lg:grid-cols-4">
             {stats.map((s) => (
               <div key={s.id}>
-                <div className="font-heading text-3xl font-bold text-[#D98A2B]">
+                <div className="font-heading text-3xl font-bold text-[#B8332A]">
                   <AnimatedCounter target={s.value} suffix={s.suffix} />
                 </div>
                 <p className="mt-1 text-sm font-medium text-[#EFE8D8]">{s.label}</p>

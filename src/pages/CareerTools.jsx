@@ -13,6 +13,7 @@ import InterviewPrep from '../components/tools/InterviewPrep';
 import CodingPractice from '../components/tools/CodingPractice';
 import CareerRoadmaps from '../components/tools/CareerRoadmaps';
 import SkillEvaluation from '../components/tools/SkillEvaluation';
+import { useLanguage } from '../context/LanguageContext';
 
 const TABS = [
   { id: 'resume', label: 'Resume Builder', icon: FileText },
@@ -26,6 +27,7 @@ const TABS = [
 export default function CareerTools() {
   const [searchParams, setSearchParams] = useSearchParams();
   const activeTab = searchParams.get('tab') || 'resume';
+  const { t } = useLanguage();
 
   const setTab = (id) => {
     setSearchParams({ tab: id });
@@ -38,11 +40,11 @@ export default function CareerTools() {
           <span className="inline-block rounded-md border border-[#D6CCB8] bg-[#FBF8F1] px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-[#C84B31]">
             Career Tools Studio
           </span>
-          <h1 className="mt-3 font-heading text-3xl font-bold text-[#22201E] sm:text-4xl">
-            Prepare, Practice &amp; Stand Out
+          <h1 className="mt-3 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-4xl">
+            {t.pages.careerToolsTitle}
           </h1>
-          <p className="mt-1.5 text-sm text-[#5C574F]">
-            6 interactive client-side tools to craft your resume, test ATS match, and practice interviews.
+          <p className="mt-1.5 text-sm text-[#5C5855]">
+            {t.pages.careerToolsSub}
           </p>
 
           {/* Tool Navigation Tabs */}
@@ -57,8 +59,8 @@ export default function CareerTools() {
                   onClick={() => setTab(tab.id)}
                   className={`inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold transition-all cursor-pointer ${
                     active
-                      ? 'bg-[#1B365D] text-[#F6F1E7] shadow-sm'
-                      : 'border border-[#D6CCB8] bg-[#FBF8F1] text-[#5C574F] hover:border-[#1B365D] hover:text-[#1B365D]'
+                      ? 'bg-[#B8332A] text-white shadow-sm'
+                      : 'border border-[#D6CEC2] bg-[#FFFDF9] text-[#5C5855] hover:border-[#B8332A] hover:text-[#B8332A]'
                   }`}
                 >
                   <Icon className="h-4 w-4" />

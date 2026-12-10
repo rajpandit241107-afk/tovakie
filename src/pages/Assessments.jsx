@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import assessmentsData from '../data/assessments.json';
 import { useToast } from '../context/ToastContext';
+import { useLanguage } from '../context/LanguageContext';
 
 const CATEGORIES = [
   { id: 'All', label: 'All Assessments', icon: Layers },
@@ -33,6 +34,7 @@ export default function Assessments() {
   const [answers, setAnswers] = useState({});
   const [secondsLeft, setSecondsLeft] = useState(0);
   const { showToast } = useToast();
+  const { t } = useLanguage();
 
   const filtered = assessmentsData.filter(
     (a) => selectedCategory === 'All' || a.category === selectedCategory
@@ -244,7 +246,7 @@ export default function Assessments() {
                   <button
                     type="button"
                     onClick={() => setCurrentIdx((i) => i + 1)}
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#1B365D] px-4 py-2 text-xs font-semibold text-[#F6F1E7] hover:bg-[#C84B31] cursor-pointer"
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#B8332A] px-4 py-2 text-xs font-semibold text-white hover:bg-[#96261E] cursor-pointer"
                   >
                     Next Question
                     <ArrowRight className="h-3.5 w-3.5" />
@@ -421,11 +423,11 @@ export default function Assessments() {
             <Award className="h-3.5 w-3.5" />
             Proctored &amp; Practice Tests
           </span>
-          <h1 className="mt-3 font-heading text-3xl font-bold text-[#22201E] sm:text-4xl">
-            Skill Assessments
+          <h1 className="mt-3 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-4xl">
+            {t.pages.assessmentsTitle}
           </h1>
-          <p className="mt-1.5 text-sm text-[#5C574F]">
-            Take timed technical, coding, domain, and MCQ tests to earn Hanko-verified skill badges.
+          <p className="mt-1.5 text-sm text-[#5C5855]">
+            {t.pages.assessmentsSub}
           </p>
         </div>
 
@@ -440,8 +442,8 @@ export default function Assessments() {
                 onClick={() => setSelectedCategory(cat.id)}
                 className={`inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold transition-all cursor-pointer ${
                   active
-                    ? 'bg-[#1B365D] text-[#F6F1E7] shadow-sm'
-                    : 'border border-[#D6CCB8] bg-[#FBF8F1] text-[#5C574F] hover:border-[#1B365D] hover:text-[#1B365D]'
+                    ? 'bg-[#B8332A] text-white shadow-sm'
+                    : 'border border-[#D6CEC2] bg-[#FFFDF9] text-[#5C5855] hover:border-[#B8332A] hover:text-[#B8332A]'
                 }`}
               >
                 <Icon className="h-4 w-4" />
@@ -491,7 +493,7 @@ export default function Assessments() {
                 <button
                   type="button"
                   onClick={() => openInfo(item)}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#1B365D] px-4 py-2 text-xs font-semibold text-[#F6F1E7] hover:bg-[#C84B31] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#B8332A] px-4 py-2 text-xs font-semibold text-white hover:bg-[#96261E] cursor-pointer"
                 >
                   View Details &amp; Start
                   <ArrowRight className="h-3.5 w-3.5" />

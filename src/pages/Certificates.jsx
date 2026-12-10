@@ -12,6 +12,7 @@ import {
 import documentsData from '../data/documents.json';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
+import { useLanguage } from '../context/LanguageContext';
 
 function downloadCertificatePng(cert) {
   const canvas = document.createElement('canvas');
@@ -95,6 +96,7 @@ const ACCENT_MAP = {
 export default function Certificates() {
   const { user, isAuthenticated } = useAuth();
   const { showToast } = useToast();
+  const { t } = useLanguage();
   const [previewCert, setPreviewCert] = useState(null);
 
   const certificateRecords = documentsData.records.filter(
@@ -115,8 +117,8 @@ export default function Certificates() {
             <ShieldCheck className="h-3.5 w-3.5" />
             Tamper-Proof Credentials
           </span>
-          <h1 className="mt-4 font-heading text-3xl font-bold text-[#22201E] sm:text-5xl">
-            Verified Certificates &amp; Credentials
+          <h1 className="mt-4 font-heading text-3xl font-bold text-[#1F1E1D] sm:text-5xl">
+            {t.pages.certificatesTitle}
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-[#5C574F] sm:text-base">
             Every Tovakie certificate carries a unique Credential ID stamped with our digital
@@ -244,7 +246,7 @@ export default function Certificates() {
                   <button
                     type="button"
                     onClick={() => handleDownload(cert)}
-                    className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#1B365D] px-3.5 py-2.5 text-xs font-semibold text-[#F6F1E7] hover:bg-[#C84B31] cursor-pointer"
+                    className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#B8332A] px-3.5 py-2.5 text-xs font-semibold text-white hover:bg-[#96261E] cursor-pointer"
                   >
                     <Download className="h-3.5 w-3.5" />
                     Download

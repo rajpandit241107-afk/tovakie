@@ -6,7 +6,7 @@ export default function AuthLayout({ title, subtitle, children }) {
     <div className="asanoha-bg min-h-[calc(100vh-4rem)] py-12 px-4 sm:px-6 lg:px-8 flex items-center justify-center">
       <div className="washi-card-elevated grid w-full max-w-4xl overflow-hidden rounded-xl md:grid-cols-5">
         {/* Left Aizome Indigo Craft Panel */}
-        <div className="asanoha-bg-light hidden md:flex md:col-span-2 flex-col justify-between bg-[#1B365D] p-8 text-[#F6F1E7]">
+        <div className="asanoha-bg-light hidden md:flex md:col-span-2 flex-col justify-between border-r border-[#D6CEC2] bg-[#1F1E1D] p-8 text-[#FAF7F2]">
           <div>
             <Link to="/" className="flex items-center gap-3">
               <img
@@ -16,7 +16,7 @@ export default function AuthLayout({ title, subtitle, children }) {
               />
               <div>
                 <span className="font-heading text-lg font-bold block leading-tight">Tovakie</span>
-                <span className="text-[10px] uppercase tracking-widest text-[#D98A2B]">
+                <span className="text-[10px] uppercase tracking-widest text-[#B8332A]">
                   Technologies
                 </span>
               </div>

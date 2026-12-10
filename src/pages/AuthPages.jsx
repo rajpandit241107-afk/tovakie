@@ -80,7 +80,7 @@ export function LoginPage() {
 
         <button
           type="submit"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#1B365D] px-5 py-3 text-sm font-semibold text-[#F6F1E7] shadow-sm hover:bg-[#C84B31] transition-colors cursor-pointer"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#B8332A] px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#96261E] transition-colors cursor-pointer"
         >
           Sign In
           <ArrowRight className="h-4 w-4" />
@@ -188,7 +188,7 @@ export function RegisterPage() {
 
         <button
           type="submit"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#1B365D] px-5 py-3 text-sm font-semibold text-[#F6F1E7] shadow-sm hover:bg-[#C84B31] transition-colors cursor-pointer"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#B8332A] px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#96261E] transition-colors cursor-pointer"
         >
           Create Free Account
           <ArrowRight className="h-4 w-4" />
@@ -265,7 +265,7 @@ export function ForgotPasswordPage() {
 
           <button
             type="submit"
-            className="w-full rounded-lg bg-[#1B365D] px-5 py-3 text-sm font-semibold text-[#F6F1E7] hover:bg-[#C84B31] cursor-pointer"
+            className="w-full rounded-lg bg-[#B8332A] px-5 py-3 text-sm font-semibold text-white hover:bg-[#96261E] cursor-pointer"
           >
             Send Reset Link
           </button>
