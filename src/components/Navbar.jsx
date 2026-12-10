@@ -45,10 +45,9 @@ export default function Navbar() {
   }, []);
 
   const navLinkClass = ({ isActive }) =>
-    `text-sm font-medium transition-colors whitespace-nowrap ${
-      isActive
-        ? 'text-[#B8332A] font-semibold'
-        : 'text-[#5C5855] hover:text-[#1F1E1D]'
+    `text-sm font-medium transition-colors whitespace-nowrap ${isActive
+      ? 'text-[#B8332A] font-semibold'
+      : 'text-[#5C5855] hover:text-[#1F1E1D]'
     }`;
 
   const handleLogout = () => {
@@ -66,22 +65,20 @@ export default function Navbar() {
       <button
         type="button"
         onClick={() => setLang('en')}
-        className={`rounded-full px-2.5 py-1 text-xs font-bold transition-all cursor-pointer ${
-          lang === 'en'
+        className={`rounded-full px-2.5 py-1 text-xs font-bold transition-all cursor-pointer ${lang === 'en'
             ? 'bg-[#B8332A] text-white shadow-sm'
             : 'text-[#5C5855] hover:text-[#1F1E1D]'
-        }`}
+          }`}
       >
         EN
       </button>
       <button
         type="button"
         onClick={() => setLang('ja')}
-        className={`rounded-full px-2.5 py-1 text-xs font-bold transition-all cursor-pointer ${
-          lang === 'ja'
+        className={`rounded-full px-2.5 py-1 text-xs font-bold transition-all cursor-pointer ${lang === 'ja'
             ? 'bg-[#B8332A] text-white shadow-sm'
             : 'text-[#5C5855] hover:text-[#1F1E1D]'
-        }`}
+          }`}
       >
         日本語
       </button>
@@ -94,7 +91,7 @@ export default function Navbar() {
         {/* Brand Logo */}
         <Link to="/" className="flex items-center gap-3 group shrink-0">
           <img
-            src="/logo.jpg"
+            src="/logo.jpeg"
             alt="Tovakie Technologies Logo"
             className="h-11 w-11 rounded-full border border-[#D6CEC2] bg-[#FFFDF9] object-contain p-0.5 shadow-sm transition-transform group-hover:scale-105"
           />
@@ -138,9 +135,8 @@ export default function Navbar() {
             >
               {t.nav.careerTools}
               <ChevronDown
-                className={`h-4 w-4 transition-transform duration-200 ${
-                  toolsOpen ? 'rotate-180 text-[#B8332A]' : ''
-                }`}
+                className={`h-4 w-4 transition-transform duration-200 ${toolsOpen ? 'rotate-180 text-[#B8332A]' : ''
+                  }`}
               />
             </button>
 

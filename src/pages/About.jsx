@@ -15,7 +15,7 @@ export default function About() {
           <div className="mx-auto max-w-3xl text-center">
             <div className="mx-auto mb-5 flex justify-center">
               <img
-                src="/logo.jpg"
+                src="/logo.jpeg"
                 alt="Tovakie Technologies Official Emblem"
                 className="h-24 w-24 rounded-full border-2 border-[#D6CCB8] bg-[#FBF8F1] object-contain p-1 shadow-md"
               />

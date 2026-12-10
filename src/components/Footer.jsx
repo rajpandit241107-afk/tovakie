@@ -25,7 +25,7 @@ export default function Footer() {
           <div className="space-y-4">
             <Link to="/" className="flex items-center gap-3.5">
               <img
-                src="/logo.jpg"
+                src="/logo.jpeg"
                 alt="Tovakie Technologies Logo"
                 className="h-16 w-16 shrink-0 rounded-full border border-[#D6CEC2]/60 bg-[#FFFDF9] object-contain p-0.5 shadow-sm"
               />

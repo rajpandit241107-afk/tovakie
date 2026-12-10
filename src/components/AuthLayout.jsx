@@ -10,7 +10,7 @@ export default function AuthLayout({ title, subtitle, children }) {
           <div>
             <Link to="/" className="flex items-center gap-3">
               <img
-                src="/logo.jpg"
+                src="/logo.jpeg"
                 alt="Tovakie Technologies Logo"
                 className="h-12 w-12 rounded-full border border-[#D6CCB8]/70 bg-[#FBF8F1] object-contain p-0.5 shadow-sm"
               />
